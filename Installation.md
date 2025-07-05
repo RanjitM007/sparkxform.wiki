@@ -29,14 +29,21 @@ pip install -e .
 
 ##### This will install the package in editable mode.
 
-💻 Requirements
-sparkxform requires the following:
+### 💻 Requirements
+`sparkxform` requires the following:
 
-pyspark >= 3.0.0
+- `pyspark >= 3.0.0`
 
-Python standard libraries
+- Python standard libraries
 
 Dependencies are listed in the requirements.txt file.
 
-✅ Verifying Installation
+----
+
+##### ✅ Verifying Installation
 In Python:
+
+```python
+from sparkxform import assign_next_id
+```
+If no errors occur, you're ready to go!
