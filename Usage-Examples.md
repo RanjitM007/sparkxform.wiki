@@ -41,7 +41,7 @@ cleaned_df = clean_strings(df, ["name"])
 cleaned_df.show()
 
 ```
-
+---
 ### 📅 Example: Parse Dates
 ```python
 from sparkxform import parse_dates
